@@ -1,0 +1,15 @@
+[project]
+name = "ytm-playlist-exporter"
+version = "0.1.0"
+description = "Export YouTube Music playlists to M3U files"
+requires-python = ">=3.13"
+dependencies = [
+    "ytmusicapi==1.10.3",
+    "pandas==2.3.1",
+    "rapidfuzz==3.13.0",
+]
+
+[dependency-groups]
+dev = [
+    "flake8==7.3.0",
+]
